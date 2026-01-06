@@ -152,13 +152,12 @@ For users in the European Union, QuickExport is GDPR compliant because:
 If you have questions about this Privacy Policy, please contact us:
 
 **Email:** dialectforge@gmail.com 
-**GitHub Issues:** https://github.com/yourusername/quickexport/issues
-
+**GitHub Issues:** (https://dialectforge.github.io/quickexport-privacy/)
 ## Open Source
 
 QuickExport's source code is available for review. You can verify our privacy claims by examining the code:
 
-**GitHub Repository:** https://github.com/yourusername/quickexport
+**GitHub Repository:** (https://dialectforge.github.io/quickexport-privacy/)
 
 ## Compliance Certifications
 
